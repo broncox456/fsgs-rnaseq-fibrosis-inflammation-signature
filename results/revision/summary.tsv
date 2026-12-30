@@ -1,0 +1,2 @@
+cases	controls	genes_tested	DEGs	mapped_DEGs	median_ARI	ARI_q05	ARI_q95
+93	8	22990	2402	1940	0.893322332927943	0.412701015300995	1
